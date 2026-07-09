@@ -1,0 +1,7 @@
+streamlit>=1.32
+qrcode[pil]
+Pillow
+opencv-python-headless
+pandas
+openpyxl
+numpy
